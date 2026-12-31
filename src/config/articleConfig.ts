@@ -13,7 +13,7 @@ export const articleConfig: ArticleConfig = withUserConfig("article", {
 	},
 	discovery: {
 		// 总开关关闭后不计算、不渲染文章尾部的延伸阅读区域。
-		enable: true,
+		enable: false,
 		related: {
 			// 只展示至少共享一个标签或分类的文章。
 			enable: true,

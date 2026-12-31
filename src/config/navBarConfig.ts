@@ -121,9 +121,8 @@ const defaultNavBarConfig: NavBarConfig = {
 		LinkPresets.Archive,
 		LinkPresets.Friends,
 		LinkPresets.Moments,
-		LinkPresets.Anime,
-		LinkPresets.Compass,
 		LinkPresets.Albums,
+		LinkPresets.About,
 		{
 			name: i18n(I18nKey.more),
 			icon: "material-symbols:apps-rounded",
@@ -131,13 +130,13 @@ const defaultNavBarConfig: NavBarConfig = {
 				...(timelineConfig.enable ? [LinkPresets.Timeline] : []),
 				...(projectsConfig.enable ? [LinkPresets.Projects] : []),
 				...(devicesConfig.enable ? [LinkPresets.Devices] : []),
+				LinkPresets.Compass,
+				LinkPresets.Anime,
 				...(skillsConfig.enable ? [LinkPresets.Skills] : []),
 				// 分类/标签入口不进导航菜单（避免菜单项过多），预设已登记指向独立页面，
 				// 需要时取消注释即可
 				// LinkPresets.Categories,
 				// LinkPresets.Tags,
-				LinkPresets.About,
-				LinkPresets.GitHub,
 			],
 		},
 	],

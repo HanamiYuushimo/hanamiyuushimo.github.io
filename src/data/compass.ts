@@ -38,81 +38,68 @@ export interface CompassShelf {
 export const compassData: CompassShelf[] = [
 	{
 		key: "dev",
-		name: "Development",
+		name: "开发",
 		icon: "material-symbols:code-rounded",
-		blurb: "Sites I keep open while writing code",
+		/*blurb: "Sites I keep open while writing code",*/
 		entries: [
 			{
 				label: "GitHub",
 				href: "https://github.com",
-				note: "Code hosting & collaboration",
+				note: "全球最大的同性交友网站（雾",
 				icon: "fa6-brands:github",
 			},
 			{
 				label: "MDN",
 				href: "https://developer.mozilla.org",
-				note: "Authoritative web docs",
+				note: "提供前端三件套的相关文档",
 				icon: "material-symbols:menu-book-rounded",
 			},
 			{
-				label: "Stack Overflow",
-				href: "https://stackoverflow.com",
-				note: "Q&A and debugging",
+				label: "生如夏花",
+				href: "https://viva-la-vita.org/",
+				note: "这何尝不是一种开发（",
+				icon: "material-symbols:favorite-rounded",
 			},
 		],
 	},
 	{
 		key: "design",
-		name: "Design",
+		name: "设计",
 		icon: "material-symbols:palette-outline-rounded",
-		blurb: "Colors, icons and inspiration",
 		entries: [
 			{
 				label: "Iconify",
 				href: "https://icon-sets.iconify.design",
-				note: "Searchable open-source icon sets",
+				note: "可搜索的开源图标集",
 			},
 			{
 				label: "Material Symbols",
 				href: "https://fonts.google.com/icons",
-				note: "Official M3 icon set",
+				note: "官方 M3 图标集",
 				icon: "material-symbols:star-rounded",
 			},
 			{
 				label: "Excalidraw",
 				href: "https://excalidraw.com",
-				note: "Hand-drawn whiteboard collaboration",
+				note: "可协作的手写白板",
 			},
 		],
 	},
 	{
-		key: "tools",
-		name: "Tools",
-		icon: "material-symbols:build-outline-rounded",
+		key: "otomad",
+		name: "音MAD",
+		icon: "material-symbols:music-video-outline-rounded",
 		entries: [
 			{
-				label: "Squoosh",
-				href: "https://squoosh.app",
-				note: "Image compression & conversion",
+				label: "KIRAKIRA",
+				href: "https://kirakira.moe",
+				note: "下一代同人视频网站",
+				icon: "material-symbols:star-rounded",
 			},
 			{
-				label: "Regex101",
-				href: "https://regex101.com",
-				note: "Regex testing & debugging",
-			},
-		],
-	},
-	{
-		key: "reads",
-		name: "Reading",
-		icon: "material-symbols:auto-stories-outline-rounded",
-		entries: [
-			{ label: "Hacker News", href: "https://news.ycombinator.com" },
-			{ label: "V2EX", href: "https://www.v2ex.com" },
-			{
-				label: "Solidot",
-				href: "https://www.solidot.org",
-				note: "Tech and culture news",
+				label: "音之墨",
+				href: "https://otm.ink/",
+				note: "如墨一般浸润。",
 			},
 		],
 	},
